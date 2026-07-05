@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 fetch_fundamentals.py AAPL)",
+      "Bash(python3 fetch_fundamentals.py NVDA)",
+      "Bash(python3 fetch_fundamentals.py KO)"
+    ]
+  }
+}
